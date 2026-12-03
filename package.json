@@ -1,0 +1,22 @@
+{
+  "name": "daggerheart-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  
+    "scripts": {
+      "check": "tsc --noEmit",
+      "build": "tsc --noEmit && esbuild src/main.ts --bundle --format=esm --sourcemap --outfile=scripts/main.js",
+      "watch": "esbuild src/main.ts --bundle --format=esm --sourcemap --outfile=scripts/main.js --watch",
+      "macros": "tsc --noEmit && node tools/build-macros.mjs",
+      "macros:watch": "node tools/build-macros.mjs --watch"
+    },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3"
+  }
+}

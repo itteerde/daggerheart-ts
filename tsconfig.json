@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "module": "es2022",
+        "target": "es2022",
+        "noEmit": true,
+        "skipLibCheck": true,
+        "paths": {
+            "@client/*": ["../daggerheart/foundry/client/*"],
+            "@common/*": ["../daggerheart/foundry/common/*"]
+        },
+        "allowJs": true,
+        "checkJs": false,
+        "noImplicitAny": false,
+        "noUncheckedIndexedAccess": false,
+        "moduleDetection": "force"
+    },
+    "include": [
+        "src/**/*.ts",
+        "../daggerheart/foundry/client/client.mjs",
+        "../daggerheart/daggerheart.d.ts",
+        "../daggerheart/daggerheart.mjs",
+        "../daggerheart/module/**/*.d.ts"
+    ]
+}
